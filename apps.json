@@ -42,6 +42,12 @@
       "name": "Draw One Line",
       "tagline": "Draw each figure in one stroke",
       "icon": "https://panda.az/img/one-line.png?v=2026-11-25"
+    },
+    {
+      "package": "com.pandaaz.ballrun",
+      "name": "Kaboball",
+      "tagline": "Robot ball battles, arenas and bosses",
+      "icon": "https://panda.az/img/kaboball.png?v=2026-11-30"
     }
   ]
 }
