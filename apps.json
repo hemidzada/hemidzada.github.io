@@ -48,6 +48,12 @@
       "name": "Kaboball",
       "tagline": "Robot ball battles, arenas and bosses",
       "icon": "https://panda.az/img/kaboball.png?v=2026-11-30"
+    },
+    {
+      "package": "com.pandaaz.imposter",
+      "name": "Imposter",
+      "tagline": "Party word game: find the imposter",
+      "icon": "https://panda.az/img/imposter.png?v=2026-12-06"
     }
   ]
 }
