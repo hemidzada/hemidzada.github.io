@@ -1,2 +1,5 @@
 /apps.json
   Access-Control-Allow-Origin: *
+
+/test/*
+  X-Robots-Tag: noindex, nofollow
