@@ -1,12 +1,6 @@
 {
-  "_note": "Cross-promo list read by our apps (More from Panda.az). When an icon changes: replace img/<app>.png AND bump ?v= so apps download it again. SquishyCast (Families) is not listed and never reads this file.",
+  "_note": "Cross-promo list read by our apps (More from Panda.az). When an icon changes: replace img/<app>.png AND bump ?v= so apps download it again. At most two games are listed (studio rule 2026-12-22); never leave the list empty. SquishyCast (Families) is not listed and never reads this file.",
   "apps": [
-    {
-      "package": "com.pandaaz.pocketcards",
-      "name": "Sunday Solitaire",
-      "tagline": "Klondike, Spider, FreeCell and more",
-      "icon": "https://panda.az/img/pocket-cards.png?v=2026-10-24"
-    },
     {
       "package": "com.studio.traintracks",
       "name": "Train Tracks",
@@ -14,46 +8,10 @@
       "icon": "https://panda.az/img/train-tracks.png?v=2026-10-20"
     },
     {
-      "package": "com.pandaaz.pocketlogic",
-      "name": "KinQueens",
-      "tagline": "Queens · Path · Sun & Moon",
-      "icon": "https://panda.az/img/pocket-logic.png?v=2026-10-23"
-    },
-    {
-      "package": "com.pandaaz.pocketwords",
-      "name": "Kinwords",
-      "tagline": "Word solitaire with categories",
-      "icon": "https://panda.az/img/pocket-words.png?v=2026-10-23"
-    },
-    {
       "package": "com.pandaaz.getaway",
       "name": "Escape Getaway",
       "tagline": "Arcade police chase, 14 cars",
       "icon": "https://panda.az/img/escape-getaway.png?v=2026-10-31"
-    },
-    {
-      "package": "com.pandaaz.kindoku",
-      "name": "Kindoku",
-      "tagline": "Cat sudoku: one cat per row, column and colour",
-      "icon": "https://panda.az/img/kindoku.png?v=2026-11-13"
-    },
-    {
-      "package": "com.pandaaz.onelinepuzzle",
-      "name": "Draw One Line",
-      "tagline": "Draw each figure in one stroke",
-      "icon": "https://panda.az/img/one-line.png?v=2026-11-25"
-    },
-    {
-      "package": "com.pandaaz.ballrun",
-      "name": "Kaboball",
-      "tagline": "Robot ball battles, arenas and bosses",
-      "icon": "https://panda.az/img/kaboball.png?v=2026-11-30"
-    },
-    {
-      "package": "com.pandaaz.imposter",
-      "name": "Imposter",
-      "tagline": "Party word game: find the imposter",
-      "icon": "https://panda.az/img/imposter.png?v=2026-12-06"
     }
   ]
 }
