@@ -3,3 +3,6 @@
 
 /test/*
   X-Robots-Tag: noindex, nofollow
+
+/imposter-test/*
+  X-Robots-Tag: noindex, nofollow
