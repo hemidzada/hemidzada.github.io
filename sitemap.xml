@@ -15,9 +15,10 @@
   <url><loc>https://panda.az/one-line/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://panda.az/imposter/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://panda.az/brewbox/</loc><lastmod>2026-12-25</lastmod></url>
-  <url><loc>https://panda.az/daily/</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://panda.az/queens/archive/</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://panda.az/queens/2027-01-01/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://panda.az/daily/</loc><lastmod>2027-01-02</lastmod></url>
+  <url><loc>https://panda.az/queens/archive/</loc><lastmod>2027-01-02</lastmod></url>
+  <url><loc>https://panda.az/queens/2027-01-02/</loc><lastmod>2027-01-02</lastmod></url>
+  <url><loc>https://panda.az/queens/2027-01-01/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://panda.az/queens/2026-12-31/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://panda.az/queens/2026-12-30/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://panda.az/queens/2026-12-29/</loc><lastmod>2026-12-30</lastmod></url>
@@ -110,8 +111,9 @@
   <url><loc>https://panda.az/queens/2026-10-03/</loc><lastmod>2026-10-04</lastmod></url>
   <url><loc>https://panda.az/queens/2026-10-02/</loc><lastmod>2026-10-03</lastmod></url>
   <url><loc>https://panda.az/queens/2026-10-01/</loc><lastmod>2026-10-02</lastmod></url>
-  <url><loc>https://panda.az/path/archive/</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://panda.az/path/2027-01-01/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://panda.az/path/archive/</loc><lastmod>2027-01-02</lastmod></url>
+  <url><loc>https://panda.az/path/2027-01-02/</loc><lastmod>2027-01-02</lastmod></url>
+  <url><loc>https://panda.az/path/2027-01-01/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://panda.az/path/2026-12-31/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://panda.az/path/2026-12-30/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://panda.az/path/2026-12-29/</loc><lastmod>2026-12-30</lastmod></url>
@@ -204,8 +206,9 @@
   <url><loc>https://panda.az/path/2026-10-03/</loc><lastmod>2026-10-04</lastmod></url>
   <url><loc>https://panda.az/path/2026-10-02/</loc><lastmod>2026-10-03</lastmod></url>
   <url><loc>https://panda.az/path/2026-10-01/</loc><lastmod>2026-10-02</lastmod></url>
-  <url><loc>https://panda.az/sun-moon/archive/</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://panda.az/sun-moon/2027-01-01/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://panda.az/sun-moon/archive/</loc><lastmod>2027-01-02</lastmod></url>
+  <url><loc>https://panda.az/sun-moon/2027-01-02/</loc><lastmod>2027-01-02</lastmod></url>
+  <url><loc>https://panda.az/sun-moon/2027-01-01/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://panda.az/sun-moon/2026-12-31/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://panda.az/sun-moon/2026-12-30/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://panda.az/sun-moon/2026-12-29/</loc><lastmod>2026-12-30</lastmod></url>
